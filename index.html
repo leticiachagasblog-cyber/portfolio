@@ -200,6 +200,10 @@ section{padding:110px 0}
   .sobre h2{font-size:clamp(28px,7.6vw,40px)}
   .sobre p.intro{font-size:15px}
   .rota{margin:0 0 30px}
+  /* fotos no celular: duas em duas, mesmo tamanho; a primeira grande */
+  .galeria{columns:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .galeria img{margin:0;aspect-ratio:3/4;height:auto;object-fit:cover;border-radius:12px}
+  .galeria img:first-child{grid-column:span 2;aspect-ratio:4/5}
   .destaques{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
   .destaques .v{scroll-snap-align:start}
   .botoes-nicho{grid-template-columns:1fr}
