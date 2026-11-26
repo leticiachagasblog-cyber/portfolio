@@ -225,7 +225,16 @@ section{padding:110px 0}
   .numeros b{font-size:32px}
   .lista{grid-auto-columns:62%}
   .destaques{grid-template-columns:repeat(3,80%)}
-  .passos{grid-template-columns:1fr}
+  /* processo no celular: dois em dois */
+  .passos{grid-template-columns:1fr 1fr;gap:24px 14px}
+  .passos h3{font-size:19px;margin:8px 0 6px}
+  .passos small{font-size:10px;letter-spacing:.1em}
+  .passos p{font-size:13px}
+  /* UGC e influência lado a lado */
+  .modos{grid-template-columns:1fr 1fr;gap:10px}
+  .modos div{padding:16px 14px;border-radius:14px}
+  .modos b{font-size:20px}
+  .modos p{font-size:12.5px;line-height:1.45}
   /* pacotes no celular: dois lado a lado, mais compactos */
   .pacotes{grid-template-columns:1fr 1fr;gap:10px}
   .pac{padding:18px 14px;border-radius:14px}
