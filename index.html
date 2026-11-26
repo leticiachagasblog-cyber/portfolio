@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letícia Chagas · UGC creator & influenciadora</title>
+<meta name="description" content="Vídeos UGC de beleza, cuidado e achadinhos que fazem a sua cliente se enxergar usando o seu produto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#F6F0E8; --creme-2:#EFE6DA; --tinta:#1D1416; --tinta-2:#5B4D50;
+  --vinho:#8E1B24; --vinho-2:#B23A44; --linha:#DCCFC0; --branco:#fff;
+  --serif:"Playfair Display",Georgia,serif; --sans:"Plus Jakarta Sans",system-ui,sans-serif;
+  --larg:1180px; --raio:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{background:var(--creme);color:var(--tinta);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--larg);margin:0 auto;padding:0 24px}
+.etq{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--vinho)}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5.4vw,64px);margin:14px 0 18px}
+h2 em,h1 em{font-style:italic;color:var(--vinho)}
+.sub{color:var(--tinta-2);max-width:520px}
+section{padding:110px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-escuro{background:var(--tinta);color:var(--creme)}
+.btn-escuro:hover{background:var(--vinho)}
+.btn-claro{background:var(--creme);color:var(--tinta)}
+.btn-linha{border:1.5px solid currentColor}
+.seta{font-size:14px}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:50;background:rgba(246,240,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.marca{display:flex;flex-direction:column;line-height:1.1}
+.marca b{font-family:var(--serif);font-size:22px}
+.marca span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--tinta-2);margin-top:3px}
+.menu{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:500}
+.menu a:not(.btn):hover{color:var(--vinho)}
+.menu .btn{padding:11px 20px;font-size:14px}
+.nichos-barra{border-top:1px solid var(--linha)}
+.nichos-barra .wrap{display:flex;gap:30px;height:44px;align-items:center;overflow-x:auto;scrollbar-width:none;font-size:13px;font-weight:500;white-space:nowrap}
+.nichos-barra .wrap::-webkit-scrollbar{display:none}
+.nichos-barra span{font-size:11px;letter-spacing:.18em;color:var(--tinta-2)}
+.nichos-barra a:hover{color:var(--vinho)}
+
+/* capa */
+.capa{padding:0;background:var(--tinta);color:var(--creme)}
+.capa .grade{display:grid;grid-template-columns:1.05fr 1fr;min-height:min(calc(100vh - 116px),780px)}
+.capa .texto{padding:80px 56px 80px max(24px,calc((100vw - var(--larg))/2 + 24px));display:flex;flex-direction:column;justify-content:center}
+.capa .etq{color:#E8B9BD}
+.capa h1{font-size:clamp(46px,6.4vw,92px);margin:22px 0 24px}
+.capa h1 em{color:#F0C6C9}
+.capa p{color:#D9CEC6;max-width:470px;font-size:17px}
+.capa .acoes{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.capa .foto{position:relative;overflow:hidden}
+.capa .foto img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+
+/* marcas */
+.marcas{padding:90px 0 80px}
+.marcas .cab{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.faixa{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.trilho{display:flex;gap:22px;width:max-content;animation:rolar 38s linear infinite}
+.faixa:hover .trilho{animation-play-state:paused}
+@keyframes rolar{to{transform:translateX(calc(-50% - 11px))}}
+.logo{width:190px;height:104px;flex:none;background:var(--branco);border-radius:16px;display:grid;place-items:center;padding:20px 26px;border:1px solid var(--linha)}
+.logo img{max-height:62px;max-width:100%;object-fit:contain;border-radius:8px;transition:transform .3s}
+.logo:hover img{transform:scale(1.06)}
+
+/* sobre */
+.sobre{background:var(--creme-2)}
+.sobre .grade{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:center}
+.sobre p.intro{font-size:19px;max-width:520px;color:var(--tinta-2)}
+.rota{display:flex;flex-wrap:wrap;align-items:center;gap:8px 4px;margin:40px 0 44px;font-weight:600;font-size:15px}
+.rota .c{opacity:.18;transform:translateY(6px);transition:opacity .6s,transform .6s}
+.rota .p{opacity:.18;color:var(--vinho);transition:opacity .6s;padding:0 6px}
+.rota.on .c,.rota.on .p{opacity:1;transform:none}
+.rota .c.prox{font-family:var(--serif);font-style:italic;color:var(--vinho);font-weight:500}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:560px}
+.numeros div{border-top:1.5px solid var(--tinta);padding-top:14px}
+.numeros b{font-family:var(--serif);font-size:40px;display:block;line-height:1}
+.numeros span{font-size:13px;color:var(--tinta-2)}
+.moldura{position:relative;max-width:330px;margin-left:auto;background:var(--branco);border-radius:22px;padding:10px;box-shadow:0 30px 60px -30px rgba(29,20,22,.45)}
+.moldura .perfil{display:flex;align-items:center;gap:10px;padding:6px 6px 10px;font-size:13px;font-weight:600}
+.moldura .perfil i{width:30px;height:30px;border-radius:50%;background:url(fotos/canva/sobre-2.jpg) center 20%/cover}
+.moldura .perfil small{display:block;font-weight:400;color:var(--tinta-2);font-size:11px}
+.moldura video{border-radius:14px;aspect-ratio:9/16;object-fit:cover;width:100%;background:#000}
+.som{position:absolute;bottom:22px;right:22px;background:rgba(29,20,22,.75);color:#fff;border:0;border-radius:999px;padding:8px 14px;font:600 12px var(--sans);cursor:pointer}
+
+/* vídeos */
+.destaques{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:46px 0 90px}
+.destaques .v{position:relative}
+.destaques .num{position:absolute;top:14px;left:14px;z-index:2;background:var(--creme);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:700}
+.botoes-nicho{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--linha)}
+.botoes-nicho a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:22px 18px 22px 0;border-bottom:1px solid var(--linha);font-weight:600;font-size:15px;transition:color .2s,padding .2s}
+.botoes-nicho a small{color:var(--tinta-2);font-weight:500;font-size:12px;margin-right:10px}
+.botoes-nicho a:hover{color:var(--vinho);padding-left:6px}
+.nicho{padding-top:80px}
+.nicho .cab{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.nicho h3{font-size:clamp(34px,4.4vw,52px)}
+.nicho .cab p{color:var(--tinta-2);max-width:340px;font-size:15px}
+.lista{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.v{cursor:pointer}
+.v .tela{position:relative;border-radius:var(--raio);overflow:hidden;aspect-ratio:9/16;background:var(--tinta)}
+.v video{width:100%;height:100%;object-fit:cover}
+.v .play{position:absolute;inset:0;display:grid;place-items:center;transition:opacity .3s}
+.v .play i{width:58px;height:58px;border-radius:50%;background:rgba(246,240,232,.92);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.v .play i:after{content:"";border-left:16px solid var(--tinta);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.v.tocando .play{opacity:0;pointer-events:none}
+.v .nome{margin-top:12px;font-size:14px;line-height:1.35}
+.v .nome b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--vinho);font-weight:600;margin-bottom:3px}
+
+/* meu olhar */
+.olhar{background:var(--tinta);color:var(--creme)}
+.olhar .etq{color:#E8B9BD}
+.olhar .sub{color:#CFC3BB}
+.olhar h2 em{color:#F0C6C9}
+.galeria{columns:4 220px;column-gap:16px;margin-top:46px}
+.galeria img{width:100%;border-radius:14px;margin-bottom:16px;break-inside:avoid}
+
+/* processo */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:50px;border-top:1px solid var(--linha);padding-top:34px}
+.passos small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2)}
+.passos h3{font-size:26px;margin:12px 0 10px}
+.passos p{color:var(--tinta-2);font-size:15px}
+
+/* investimento */
+.invest{background:var(--creme-2)}
+.modos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:40px 0 30px}
+.modos div{background:var(--creme);border-radius:var(--raio);padding:26px 28px;border:1px solid var(--linha)}
+.modos b{font-family:var(--serif);font-size:24px;display:block;margin-bottom:6px}
+.modos p{color:var(--tinta-2);font-size:15px}
+.pacotes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pac{background:var(--branco);border-radius:var(--raio);padding:28px 24px;display:flex;flex-direction:column;border:1px solid var(--linha)}
+.pac.dest{background:var(--tinta);color:var(--creme);border-color:var(--tinta)}
+.pac small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--tinta-2);font-weight:600}
+.pac.dest small{color:#E8B9BD}
+.pac h3{font-size:32px;margin:14px 0 2px}
+.pac .inc{font-size:14px;color:var(--tinta-2)}
+.pac.dest .inc{color:#CFC3BB}
+.pac .preco{font-family:var(--serif);font-size:38px;font-weight:700;margin:26px 0 4px}
+.pac .cada{font-size:13px;color:var(--tinta-2);min-height:20px}
+.pac.dest .cada{color:#CFC3BB}
+.pac .btn{margin-top:26px;justify-content:space-between;font-size:14px;padding:13px 20px}
+.extra{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:70px}
+.extra h3{font-size:30px;margin-bottom:18px}
+.tabela div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--linha);font-size:15px}
+.tabela b{font-weight:700}
+.incluido li{list-style:none;padding:12px 0 12px 30px;border-bottom:1px solid var(--linha);position:relative;font-size:15px}
+.incluido li:before{content:"✓";position:absolute;left:0;color:var(--vinho);font-weight:700}
+
+/* contato */
+.contato{background:var(--tinta);color:var(--creme);padding-bottom:40px}
+.contato .etq{color:#E8B9BD}
+.contato h2{font-size:clamp(44px,7vw,96px)}
+.contato h2 em{color:#F0C6C9}
+.contato .sub{color:#CFC3BB;font-size:18px}
+.contato .acoes{display:flex;gap:14px;flex-wrap:wrap;margin:36px 0 80px}
+.canais{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;border-top:1px solid rgba(246,240,232,.18);padding-top:30px}
+.canais a{display:block}
+.canais small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#B5A9A2;margin-bottom:4px}
+.canais a span{font-weight:600}
+.canais a:hover span{color:#F0C6C9}
+.rodape{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:70px;padding-top:24px;border-top:1px solid rgba(246,240,232,.18);font-size:13px;color:#B5A9A2}
+
+/* aparecer ao rolar */
+.sobe{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.sobe.on{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .menu a:not(.btn){display:none}
+  .capa .grade{grid-template-columns:1fr;max-height:none}
+  .capa .foto{order:-1;height:min(62vh,520px)}
+  .capa .texto{padding:44px 24px 56px}
+  .sobre .grade{grid-template-columns:1fr;gap:50px}
+  .moldura{margin:0 auto}
+  .destaques{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+  .destaques .v{scroll-snap-align:start}
+  .botoes-nicho{grid-template-columns:1fr}
+  .lista{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:46%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+  .lista .v{scroll-snap-align:start}
+  .passos{grid-template-columns:1fr 1fr}
+  .modos{grid-template-columns:1fr}
+  .pacotes{grid-template-columns:1fr 1fr}
+  .extra{grid-template-columns:1fr;gap:50px}
+  .canais{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  section{padding:80px 0}
+  .wrap{padding:0 16px}
+  .topo .wrap{height:64px}
+  .marca b{font-size:19px}
+  .menu .btn{padding:9px 14px;font-size:13px}
+  .logo{width:150px;height:84px}
+  .numeros b{font-size:32px}
+  .lista{grid-auto-columns:62%}
+  .destaques{grid-template-columns:repeat(3,80%)}
+  .passos{grid-template-columns:1fr}
+  .pacotes{grid-template-columns:1fr}
+  .canais{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .trilho{animation:none}
+  .sobe,.rota .c,.rota .p{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><b>Letícia Chagas</b><span>UGC creator & influenciadora</span></a>
+    <nav class="menu">
+      <a href="#sobre">Sobre mim</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#olhar">Meu olhar</a>
+      <a href="#investimento">Investimento</a>
+      <a class="btn btn-escuro" href="#" data-zap="Oi, Letícia! Vi o seu portfólio e quero conversar sobre um projeto.">Vamos criar? <span class="seta">↗</span></a>
+    </nav>
+  </div>
+  <div class="nichos-barra">
+    <div class="wrap">
+      <span>EXPLORE</span>
+      <a href="#skincare">Skincare</a>
+      <a href="#haircare">Haircare</a>
+      <a href="#corpo">Corpo e perfumaria</a>
+      <a href="#maquiagem">Maquiagem</a>
+      <a href="#achadinhos">Achadinhos e acessórios</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- 1. CAPA -->
+<section class="capa" id="inicio">
+  <div class="grade">
+    <div class="texto">
+      <p class="etq">Letícia Chagas / UGC creator & influenciadora</p>
+      <h1>Seu produto na rotina de quem <em>usa de verdade.</em></h1>
+      <p>Vídeos UGC de beleza, cuidado e achadinhos que fazem a sua cliente se enxergar usando o seu produto.</p>
+      <div class="acoes">
+        <a class="btn btn-claro" href="#videos">Ver meus vídeos <span class="seta">↓</span></a>
+        <a class="btn btn-linha" href="#" data-zap="Oi, Letícia! Vi o seu portfólio e quero conversar sobre um projeto.">Vamos criar juntas? <span class="seta">↗</span></a>
+      </div>
+    </div>
+    <div class="foto"><img src="fotos/canva/capa-1.png" alt="Letícia Chagas"></div>
+  </div>
+</section>
+
+<!-- 2. MARCAS -->
+<section class="marcas">
+  <div class="wrap cab">
+    <div>
+      <p class="etq">Marcas e parcerias</p>
+      <h2>Quem já confiou<br>no meu <em>trabalho.</em></h2>
+    </div>
+    <p class="sub">De gigantes da beleza a marcas que estão crescendo: cada vídeo feito sob medida.</p>
+  </div>
+  <div class="faixa" aria-label="Marcas com quem já trabalhei">
+    <div class="trilho" id="trilho">
+      <div class="logo"><img src="logos/oficiais/natura.svg" alt="Natura"></div>
+      <div class="logo"><img src="logos/canva/nivea.png" alt="NIVEA"></div>
+      <div class="logo"><img src="logos/oficiais/loreal.svg" alt="L'Oréal"></div>
+      <div class="logo"><img src="logos/canva/pantene.jpg" alt="Pantene"></div>
+      <div class="logo"><img src="logos/oficiais/garnier.svg" alt="Garnier"></div>
+      <div class="logo"><img src="logos/canva/mercado-livre.png" alt="Mercado Livre"></div>
+      <div class="logo"><img src="logos/oficiais/embelleze.png" alt="Embelleze"></div>
+      <div class="logo"><img src="logos/canva/sace-lady.jpg" alt="Sace Lady"></div>
+      <div class="logo"><img src="logos/oficiais/saint-germain.webp" alt="Saint Germain"></div>
+      <div class="logo"><img src="logos/oficiais/unicesumar.png" alt="UniCesumar"></div>
+      <div class="logo"><img src="logos/oficiais/plancton.png" alt="Plancton Professional"></div>
+      <div class="logo"><img src="logos/oficiais/probelle.png" alt="Probelle"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="wrap grade">
+    <div class="sobe">
+      <p class="etq">Prazer, Letícia.</p>
+      <h2>Mudo de endereço.<br><em>A câmera vem junto.</em></h2>
+      <p class="intro">Criadora UGC e influenciadora. Carioca, mãe e esposa de militar. Em cada casa nova, a mesma coisa: a rotina de verdade na frente da câmera.</p>
+      <div class="rota" id="rota">
+        <span class="c">Rio de Janeiro</span><span class="p">→</span>
+        <span class="c">Curitiba</span><span class="p">→</span>
+        <span class="c">Marabá</span><span class="p">→</span>
+        <span class="c">Salvador</span><span class="p">→</span>
+        <span class="c prox">próximo destino: em breve</span>
+      </div>
+      <div class="numeros">
+        <div><b>2018</b><span>criando conteúdo</span></div>
+        <div><b>8 dias</b><span>do produto recebido ao vídeo pronto</span></div>
+        <div><b>100%</b><span>roteiro, gravação e edição feitos por mim</span></div>
+      </div>
+    </div>
+    <div class="moldura sobe">
+      <div class="perfil"><i></i><div>leticiiachagas<small>Um dia de gravação UGC</small></div></div>
+      <video id="bastidores" src="videos/sobre-dia-de-gravacao.mp4" poster="videos/sobre-dia-de-gravacao.jpg" autoplay muted loop playsinline></video>
+      <button class="som" id="som" type="button">🔈 Ativar som</button>
+    </div>
+  </div>
+</section>
+
+<!-- 4. VÍDEOS -->
+<section id="videos">
+  <div class="wrap">
+    <p class="etq">Portfólio</p>
+    <h2>Cada produto,<br>uma <em>história real.</em></h2>
+    <p class="sub">Comece pelos destaques ou escolha o nicho da sua marca e dê o play.</p>
+
+    <div class="destaques" id="destaques"></div>
+
+    <nav class="botoes-nicho" id="botoes"></nav>
+    <div id="nichos"></div>
+  </div>
+</section>
+
+<!-- 5. MEU OLHAR -->
+<section class="olhar" id="olhar">
+  <div class="wrap">
+    <p class="etq">Fotografia</p>
+    <h2>Meu <em>olhar.</em></h2>
+    <p class="sub">Fotos de produto e de rotina, com a mesma estética dos meus vídeos.</p>
+    <div class="galeria">
+      <img src="fotos/natura-capa.png" alt="Natura Ekos" loading="lazy">
+      <img src="fotos/canva/galeria-1.jpg" alt="Foto de skincare" loading="lazy">
+      <img src="fotos/canva/galeria-2.jpg" alt="Foto com celular" loading="lazy">
+      <img src="fotos/canva/galeria-5.jpg" alt="Foto com relógio" loading="lazy">
+      <img src="fotos/canva/galeria-3.jpg" alt="Foto no espelho" loading="lazy">
+      <img src="fotos/canva/galeria-4.jpg" alt="Foto com perfume" loading="lazy">
+      <img src="fotos/canva/galeria-7.png" alt="Foto de cabelo" loading="lazy">
+      <img src="fotos/canva/galeria-6.jpg" alt="Foto com pó compacto" loading="lazy">
+      <img src="fotos/canva/galeria-8.jpg" alt="Foto de cabelo no espelho" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- 6. COMO EU TRABALHO -->
+<section id="processo">
+  <div class="wrap">
+    <p class="etq">Como eu trabalho</p>
+    <h2>Da ideia ao<br><em>vídeo pronto.</em></h2>
+    <div class="passos">
+      <div class="sobe"><small>01 · Briefing</small><h3>Entender a sua marca.</h3><p>Produto, público e objetivo da campanha.</p></div>
+      <div class="sobe"><small>02 · Roteiro</small><h3>Escrever a história.</h3><p>Gancho, cena e mensagem aprovados antes de gravar.</p></div>
+      <div class="sobe"><small>03 · Gravação e edição</small><h3>Dar vida ao roteiro.</h3><p>Eu gravo, edito e legendo.</p></div>
+      <div class="sobe"><small>04 · Entrega</small><h3>Pronto para postar.</h3><p>Vídeo entregue em até 8 dias após receber o produto.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. INVESTIMENTO -->
+<section class="invest" id="investimento">
+  <div class="wrap">
+    <p class="etq">Vamos criar para a sua marca</p>
+    <h2>Formatos e <em>investimento.</em></h2>
+    <p class="sub">Escolha o pacote que combina com a sua campanha. Os detalhes a gente alinha juntas.</p>
+
+    <div class="modos">
+      <div><b>UGC</b><p>Eu crio o vídeo e a sua marca posta nas redes, nos anúncios e nos marketplaces.</p></div>
+      <div><b>Influência</b><p>Eu crio e também publico no meu perfil, em collab com a sua marca.</p></div>
+    </div>
+
+    <div class="pacotes">
+      <div class="pac"><small>Pacote 01</small><h3>1 vídeo</h3><p class="inc">+ 1 foto de capa</p><p class="preco">R$ 250</p><p class="cada"></p><a class="btn btn-escuro" href="#" data-zap="Oi, Letícia! Quero o Pacote 01 (1 vídeo + 1 foto).">Quero este pacote <span class="seta">↗</span></a></div>
+      <div class="pac"><small>Pacote 02</small><h3>2 vídeos</h3><p class="inc">+ 2 fotos</p><p class="preco">R$ 470</p><p class="cada">R$ 235 por vídeo</p><a class="btn btn-escuro" href="#" data-zap="Oi, Letícia! Quero o Pacote 02 (2 vídeos + 2 fotos).">Quero este pacote <span class="seta">↗</span></a></div>
+      <div class="pac dest"><small>Pacote 03</small><h3>3 vídeos</h3><p class="inc">+ 3 fotos</p><p class="preco">R$ 670</p><p class="cada">cerca de R$ 223 por vídeo</p><a class="btn btn-claro" href="#" data-zap="Oi, Letícia! Quero o Pacote 03 (3 vídeos + 3 fotos).">Quero este pacote <span class="seta">↗</span></a></div>
+      <div class="pac"><small>Pacote 04</small><h3>4 vídeos</h3><p class="inc">+ 4 fotos</p><p class="preco">R$ 850</p><p class="cada">cerca de R$ 212 por vídeo</p><a class="btn btn-escuro" href="#" data-zap="Oi, Letícia! Quero o Pacote 04 (4 vídeos + 4 fotos).">Quero este pacote <span class="seta">↗</span></a></div>
+    </div>
+
+    <div class="extra">
+      <div>
+        <h3>Outros formatos.</h3>
+        <div class="tabela">
+          <div><span>1 foto</span><b>R$ 50</b></div>
+          <div><span>1 story</span><b>R$ 100</b></div>
+          <div><span>1 vídeo</span><b>R$ 250</b></div>
+          <div><span>Collab com o meu perfil</span><b>+ R$ 100</b></div>
+        </div>
+      </div>
+      <div>
+        <h3>O que está incluído.</h3>
+        <ul class="incluido">
+          <li>Uso orgânico vitalício nas redes da sua marca.</li>
+          <li>Uso em anúncios pagos por até 4 meses, sem custo adicional.</li>
+          <li>Entrega em até 8 dias após receber o produto.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. CONTATO -->
+<section class="contato" id="contato">
+  <div class="wrap">
+    <p class="etq">Sua marca, meu próximo vídeo</p>
+    <h2>Vamos criar<br><em>juntas?</em></h2>
+    <p class="sub">Me conta sobre o seu produto e a ideia da campanha. Eu te mando uma proposta de roteiro.</p>
+    <div class="acoes">
+      <a class="btn btn-claro" href="#" data-zap="Oi, Letícia! Vi o seu portfólio e quero conversar sobre um projeto.">Chamar no WhatsApp <span class="seta">↗</span></a>
+      <a class="btn btn-linha" href="mailto:leticiachagasblog@gmail.com?subject=Proposta%20de%20parceria">Prefiro e-mail <span class="seta">↗</span></a>
+    </div>
+    <div class="canais">
+      <a href="#" data-zap="Oi, Letícia! Vi o seu portfólio e quero conversar sobre um projeto."><small>WhatsApp</small><span>(21) 97927-4369</span></a>
+      <a href="mailto:leticiachagasblog@gmail.com"><small>E-mail</small><span>leticiachagasblog@gmail.com</span></a>
+      <a href="https://www.instagram.com/leticiiachagas" target="_blank" rel="noopener"><small>Instagram ↗</small><span>@leticiiachagas</span></a>
+      <a href="https://www.tiktok.com/@leticiiachagas" target="_blank" rel="noopener"><small>TikTok ↗</small><span>@leticiiachagas</span></a>
+    </div>
+    <div class="rodape"><span>Letícia Chagas · UGC creator & influenciadora</span><span>© 2026</span></div>
+  </div>
+</section>
+
+</main>
+
+<script>
+const ZAP = "5521979274369";
+document.querySelectorAll("[data-zap]").forEach(a => {
+  a.href = "https://wa.me/" + ZAP + "?text=" + encodeURIComponent(a.dataset.zap);
+  a.target = "_blank"; a.rel = "noopener";
+});
+
+// logos: duplica a fila para a faixa rodar sem emenda
+const trilho = document.getElementById("trilho");
+trilho.innerHTML += trilho.innerHTML;
+
+// vídeos
+const destaques = [
+  ["corpo-natura-ekos-tukuma", "Natura", "Natura Ekos", "fotos/natura-capa.png"],
+  ["achadinhos-compras-no-app", "Mercado Livre", "Ofertas no app", "fotos/canva/galeria-2.jpg"],
+  ["haircare-oleo-pos-treino", "Haircare", "Cabelo pós-treino · óleo capilar", "fotos/canva/galeria-7.png"],
+];
+const nichos = [
+  ["skincare", "Skincare", "Pele real, textura real, resultado que dá para ver.", [
+    ["skincare-base-roupao", "Depoimento", "Protetor solar"],
+    ["skincare-pote-laranja", "Demonstrativo", "Hidratante facial"],
+    ["skincare-uma-gota", "Antes e depois", "Sérum"],
+    ["skincare-serum-amarelo", "Problema e solução", "Vitamina C"],
+  ]],
+  ["haircare", "Haircare", "Cabelo de verdade, antes e depois sem filtro.", [
+    ["haircare-oleo-pos-treino", "Problema e solução", "Óleo capilar"],
+    ["haircare-tigela-espelho", "Antes e depois", "Tintura de cabelo"],
+    ["haircare-pantene-bambu", "Review", "Sérum Pantene"],
+    ["haircare-mascara-capilar", "Demonstrativo", "Máscara capilar"],
+  ]],
+  ["corpo", "Corpo e perfumaria", "Os cuidados e os cheiros que fazem parte do meu dia.", [
+    ["corpo-natura-ekos-tukuma", "Natura", "Natura Ekos", "fotos/natura-capa.png"],
+    ["lifestyle-cotovelo-ressecado", "Problema e solução", "Hidratante corporal"],
+    ["lifestyle-creme-de-maos", "Storytelling", "Creme de mãos"],
+    ["perfumaria-perfume", "Storytelling", "Perfume"],
+    ["perfumaria-body-splash", "Depoimento", "Body splash"],
+  ]],
+  ["maquiagem", "Maquiagem", "Praticidade para a rotina corrida.", [
+    ["maquiagem-caneta-sace-lady", "Depoimento", "Caneta multifuncional Sace Lady"],
+    ["maquiagem-caneta-bolsa", "Problema e solução", "Caneta multifuncional"],
+    ["maquiagem-po-compacto", "Review", "Pó compacto"],
+    ["maquiagem-mascara-de-cilios", "Storytelling", "Máscara de cílios"],
+  ]],
+  ["achadinhos", "Achadinhos e acessórios", "O que eu encontro, testo e indico, do marketplace à joalheria.", [
+    ["achadinhos-compras-no-app", "Mercado Livre", "Ofertas no app"],
+    ["lifestyle-penteadeira", "Shopee", "Review da penteadeira"],
+    ["acessorios-relogio", "Conversão", "Relógio Saint Germain"],
+    ["acessorios-aneis", "Unboxing", "Anéis"],
+    ["acessorios-colar-e-brinco", "POV", "Colar e brinco"],
+  ]],
+];
+// alguns arquivos foram gerados com o nome antigo do nicho
+const arquivo = id => ({
+  "corpo-natura-ekos-tukuma":"corpo-natura-ekos-tukuma",
+  "achadinhos-compras-no-app":"lifestyle-compras-no-app",
+})[id] || id;
+
+const cartao = ([id, tipo, nome, capa], extra = "") => `
+  <div class="v" data-src="videos/${arquivo(id)}.mp4">
+    ${extra}
+    <div class="tela"><video preload="none" playsinline poster="${capa || "videos/" + arquivo(id) + ".jpg"}"></video><div class="play"><i></i></div></div>
+    <p class="nome"><b>${tipo}</b>${nome}</p>
+  </div>`;
+
+document.getElementById("destaques").innerHTML =
+  destaques.map((d, i) => cartao(d, `<span class="num">0${i + 1} · destaque</span>`)).join("");
+document.getElementById("botoes").innerHTML = nichos.map(([id, nome, , vs], i) =>
+  `<a href="#${id}"><span><small>0${i + 1}</small>${nome}</span><span class="seta">↓</span></a>`).join("");
+document.getElementById("nichos").innerHTML = nichos.map(([id, nome, frase, vs], i) => `
+  <div class="nicho" id="${id}">
+    <div class="cab"><div><p class="etq">0${i + 1} / Conteúdo UGC</p><h3>${nome}</h3></div><p>${frase}</p></div>
+    <div class="lista">${vs.map(v => cartao(v)).join("")}</div>
+  </div>`).join("");
+
+document.addEventListener("click", e => {
+  const card = e.target.closest(".v");
+  if (!card) return;
+  const video = card.querySelector("video");
+  if (card.classList.contains("tocando")) return;
+  document.querySelectorAll(".v.tocando").forEach(c => {
+    const v = c.querySelector("video"); v.pause(); v.controls = false; c.classList.remove("tocando");
+  });
+  if (!video.src) video.src = card.dataset.src;
+  video.controls = true;
+  card.classList.add("tocando");
+  video.play().catch(() => {});
+});
+
+// vídeo do "sobre mim"
+const bast = document.getElementById("bastidores"), som = document.getElementById("som");
+som.addEventListener("click", () => {
+  bast.muted = !bast.muted;
+  som.textContent = bast.muted ? "🔈 Ativar som" : "🔇 Tirar som";
+  if (!bast.muted) bast.play().catch(() => {});
+});
+
+// aparecer ao rolar + rota acendendo uma cidade depois da outra
+document.querySelectorAll(".rota .c, .rota .p").forEach((el, i) => el.style.transitionDelay = (i * 0.22) + "s");
+const obs = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("on"); obs.unobserve(e.target); }
+}), { threshold: 0.25 });
+document.querySelectorAll(".sobe, .rota").forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
