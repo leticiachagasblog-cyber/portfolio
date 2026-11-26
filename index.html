@@ -226,7 +226,16 @@ section{padding:110px 0}
   .lista{grid-auto-columns:62%}
   .destaques{grid-template-columns:repeat(3,80%)}
   .passos{grid-template-columns:1fr}
-  .pacotes{grid-template-columns:1fr}
+  /* pacotes no celular: dois lado a lado, mais compactos */
+  .pacotes{grid-template-columns:1fr 1fr;gap:10px}
+  .pac{padding:18px 14px;border-radius:14px}
+  .pac small{font-size:9px;letter-spacing:.14em}
+  .pac h3{font-size:24px;margin:10px 0 2px}
+  .pac .inc{font-size:12px}
+  .pac .preco{font-size:28px;margin:16px 0 2px}
+  .pac .cada{font-size:11px;min-height:30px}
+  .pac .btn{margin-top:14px;padding:10px 12px;font-size:12px;justify-content:center;white-space:normal;text-align:center}
+  .pac .btn .seta{display:none}
   .canais{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){
