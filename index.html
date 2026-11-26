@@ -75,7 +75,10 @@ section{padding:110px 0}
 
 /* sobre */
 .sobre{background:var(--creme-2)}
-.sobre .grade{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:center}
+.sobre .grade{display:grid;grid-template-columns:1.2fr .8fr;grid-template-areas:"texto video" "extra video";gap:0 70px;align-items:center}
+.sobre-texto{grid-area:texto;align-self:end}
+.sobre-extra{grid-area:extra;align-self:start}
+.sobre .moldura{grid-area:video}
 .sobre p.intro{font-size:19px;max-width:520px;color:var(--tinta-2)}
 .rota{display:flex;flex-wrap:wrap;align-items:center;gap:8px 4px;margin:40px 0 44px;font-weight:600;font-size:15px}
 .rota .c{opacity:.18;transform:translateY(6px);transition:opacity .6s,transform .6s}
@@ -175,11 +178,28 @@ section{padding:110px 0}
 
 @media (max-width:960px){
   .menu a:not(.btn){display:none}
-  .capa .grade{grid-template-columns:1fr;max-height:none}
-  .capa .foto{order:-1;height:min(62vh,520px)}
-  .capa .texto{padding:44px 24px 56px}
-  .sobre .grade{grid-template-columns:1fr;gap:50px}
-  .moldura{margin:0 auto}
+  /* capa no celular: foto de fundo, texto por cima */
+  .capa .grade{display:block;position:relative;min-height:calc(100svh - 108px)}
+  .capa .foto{position:absolute;inset:0}
+  .capa .foto img{object-position:42% 20%}
+  .capa .foto:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,20,22,0) 30%,rgba(29,20,22,.55) 55%,rgba(29,20,22,.96) 82%)}
+  .capa .texto{position:relative;z-index:1;min-height:calc(100svh - 108px);justify-content:flex-end;padding:40px 20px 40px}
+  .capa h1{font-size:clamp(38px,10.5vw,56px);margin:14px 0 16px}
+  .capa .etq{font-size:11px}
+  .capa p{font-size:15px}
+  .capa .acoes{margin-top:24px;gap:10px}
+  .capa .acoes .btn{padding:13px 18px;font-size:14px}
+  /* sobre no celular: vídeo ao lado do texto */
+  .sobre .grade{grid-template-columns:1fr 40%;grid-template-areas:"texto video" "extra extra";gap:26px 16px;align-items:start}
+  .moldura{max-width:none;margin:0;padding:6px;border-radius:16px}
+  .moldura .perfil{padding:2px 2px 6px;font-size:10px;gap:6px}
+  .moldura .perfil i{width:20px;height:20px}
+  .moldura .perfil small{font-size:9px}
+  .moldura video{border-radius:10px}
+  .som{bottom:12px;right:12px;padding:6px 9px;font-size:10px}
+  .sobre h2{font-size:clamp(28px,7.6vw,40px)}
+  .sobre p.intro{font-size:15px}
+  .rota{margin:0 0 30px}
   .destaques{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
   .destaques .v{scroll-snap-align:start}
   .botoes-nicho{grid-template-columns:1fr}
@@ -284,10 +304,12 @@ section{padding:110px 0}
 <!-- 3. SOBRE -->
 <section class="sobre" id="sobre">
   <div class="wrap grade">
-    <div class="sobe">
+    <div class="sobre-texto sobe">
       <p class="etq">Prazer, Letícia.</p>
       <h2>Mudo de endereço.<br><em>A câmera vem junto.</em></h2>
       <p class="intro">Criadora UGC e influenciadora. Carioca, mãe e esposa de militar. Em cada casa nova, a mesma coisa: a rotina de verdade na frente da câmera.</p>
+    </div>
+    <div class="sobre-extra sobe">
       <div class="rota" id="rota">
         <span class="c">Rio de Janeiro</span><span class="p">→</span>
         <span class="c">Curitiba</span><span class="p">→</span>
