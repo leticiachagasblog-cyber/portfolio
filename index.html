@@ -62,6 +62,18 @@ section{padding:110px 0}
 .capa .foto{position:relative;overflow:hidden}
 .capa .foto img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
 
+/* depoimento */
+.depo{max-width:820px;margin:56px auto 0;padding:0 24px}
+.depo .card{position:relative;background:var(--branco);border:1px solid var(--linha);border-radius:24px;padding:44px 48px 34px;text-align:center}
+.depo .aspas{position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:56px;height:56px;border-radius:50%;background:var(--vinho);color:var(--creme);font-family:var(--serif);font-size:44px;line-height:70px}
+.depo .estrelas{color:#E0A526;font-size:18px;letter-spacing:4px}
+.depo .estrelas b{color:var(--tinta);font-family:var(--sans);font-size:14px;letter-spacing:0;margin-left:6px}
+.depo blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2.3vw,25px);line-height:1.45;margin:16px 0 26px}
+.depo .quem{display:flex;align-items:center;justify-content:center;gap:14px;text-align:left;border-top:1px solid var(--linha);padding-top:20px}
+.depo .quem img{height:22px;width:auto}
+.depo .quem span{display:block;font-size:13px;color:var(--tinta-2);line-height:1.35}
+.depo .quem b{color:var(--tinta);font-size:14px}
+
 /* marcas */
 .marcas{padding:90px 0 80px}
 .marcas .cab{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
@@ -216,6 +228,10 @@ section{padding:110px 0}
   .canais{grid-template-columns:1fr 1fr}
 }
 @media (max-width:560px){
+  .depo{margin-top:44px;padding:0 18px}
+  .depo .card{padding:38px 22px 24px;border-radius:20px}
+  .depo .quem{flex-direction:column;gap:8px;text-align:center}
+
   section{padding:80px 0}
   .wrap{padding:0 16px}
   .topo .wrap{height:64px}
@@ -323,6 +339,14 @@ section{padding:110px 0}
       <div class="logo"><img src="logos/oficiais/plancton.png" alt="Plancton Professional"></div>
       <div class="logo"><img src="logos/oficiais/probelle.png" alt="Probelle"></div>
     </div>
+  </div>
+  <div class="depo">
+    <figure class="card">
+      <div class="aspas" aria-hidden="true">“</div>
+      <p class="estrelas" aria-label="Avaliação 5 de 5">★★★★★<b>5.0</b></p>
+      <blockquote>Para o nosso primeiro trabalho juntas, você já chegou surpreendendo! Adoramos a criatividade na construção do conteúdo e a naturalidade dos takes, que deixaram o vídeo leve e muito gostoso de assistir. Amamos o resultado! 💜</blockquote>
+      <figcaption class="quem"><img src="logos/oficiais/domidona.svg" alt="Domidona"><span><b>Avaliação da marca</b><br>Sandália Mola Espiral Off White Salto Bloco</span></figcaption>
+    </figure>
   </div>
 </section>
 
