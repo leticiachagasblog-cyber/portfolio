@@ -81,7 +81,8 @@ section{padding:110px 0}
 .marcas{padding:90px 0 80px}
 .marcas .cab{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
 .faixa{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.trilho{display:flex;gap:22px;width:max-content;animation:rolar 38s linear infinite}
+.trilho{display:flex;gap:22px;width:max-content;animation:rolar 38s linear infinite paused}
+.faixa.on .trilho{animation-play-state:running}
 .faixa:hover .trilho{animation-play-state:paused}
 @keyframes rolar{to{transform:translateX(calc(-50% - 11px))}}
 .logo{width:190px;height:104px;flex:none;background:var(--branco);border-radius:16px;display:grid;place-items:center;padding:20px 26px;border:1px solid var(--linha)}
@@ -326,8 +327,8 @@ section{padding:110px 0}
   </div>
   <div class="faixa" aria-label="Marcas com quem já trabalhei">
     <div class="trilho" id="trilho">
-      <div class="logo"><img src="logos/oficiais/avon.svg" alt="Avon"></div>
       <div class="logo"><img src="logos/oficiais/domidona.svg" alt="Domidona"></div>
+      <div class="logo"><img src="logos/oficiais/avon.svg" alt="Avon"></div>
       <div class="logo"><img src="logos/oficiais/natura.svg" alt="Natura"></div>
       <div class="logo"><img src="logos/oficiais/coca-cola.svg" alt="Coca-Cola"></div>
       <div class="logo"><img src="logos/canva/nivea.png" alt="NIVEA"></div>
@@ -608,7 +609,7 @@ document.querySelectorAll(".rota .c, .rota .p").forEach((el, i) => el.style.tran
 const obs = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add("on"); obs.unobserve(e.target); }
 }), { threshold: 0.25 });
-document.querySelectorAll(".sobe, .rota").forEach(el => obs.observe(el));
+document.querySelectorAll(".sobe, .rota, .faixa").forEach(el => obs.observe(el));
 </script>
 </body>
 </html>
